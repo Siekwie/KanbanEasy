@@ -33,6 +33,20 @@ Prefer to build it yourself or run from source? See [docs/BUILDING.md](docs/BUIL
 3. Hand work to an agent: right-click the API line at the bottom of the sidebar and choose **Copy agent
    instructions**, then paste that into your `CLAUDE.md` / `AGENTS.md` or system prompt.
 
+## Agent skill
+
+If your agent supports [Agent Skills](https://agentskills.io) (Claude Code and others), you can install the board
+instructions as a skill. The agent then loads them when a task calls for the board, and nothing has to be pasted
+into your prompt:
+
+```sh
+npx skills add Siekwie/KanbanEasy
+```
+
+Or copy the [`skills/kanbaneasy`](skills/kanbaneasy) folder into your agent's skills folder (`~/.claude/skills/` for
+Claude Code). The skill works for any board: it asks the API for your project key, names and column rules, which
+the copied instructions have written in.
+
 ## Features
 
 - **Board**: columns you can drag cards between, smooth reordering, and undo/redo for everything.

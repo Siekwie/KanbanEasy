@@ -41,6 +41,8 @@ curl -s -d title='Follow-up: flaky retry test' -d status=backlog localhost:7420/
 **Wiring it into an agent:** right-click the API line at the bottom of the sidebar and choose **Copy agent
 instructions**. That puts a short "here's your task board and how to use it" snippet on your clipboard for
 `CLAUDE.md` / `AGENTS.md` or a system prompt. To hand an agent a single task, use **Agent prompt** in the issue panel.
+Agents that support Agent Skills can install [`skills/kanbaneasy`](../skills/kanbaneasy/SKILL.md) instead: see
+[Agent skill](../README.md#agent-skill) in the README.
 
 ## `kb` CLI
 

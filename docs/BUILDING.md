@@ -56,7 +56,8 @@ love .            # run
 Layout: `src/store.lua` is the data model (pure Lua). `src/api.lua` is the HTTP router (pure Lua) and
 `src/server.lua` is the non-blocking LuaSocket server. `src/persist.lua` handles saving. `src/app.lua` wires it all
 together, and `src/ui/` holds the views (`board`, `detail`, `chrome`, `overlay`) plus a small immediate-mode core
-and a text editor widget.
+and a text editor widget. `skills/kanbaneasy/SKILL.md` is the agent skill: it repeats part of the API, so update
+it when a route or field it mentions changes.
 
 Fonts: [Inter](https://rsms.me/inter/) and [JetBrains Mono](https://www.jetbrains.com/lp/mono/), both under the
 SIL Open Font License (see `assets/fonts/`).
